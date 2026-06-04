@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人作品集 - 设计师</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">PORTFOLIO<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于我</a></li>
+        <li><a href="graphic.html">平面设计</a></li>
+        <li><a href="video.html">视频作品</a></li>
+        <li><a href="web.html">网页设计</a></li>
+        <li><a href="ui.html">UI设计</a></li>
+        <li><a href="contact.html">联系我</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="tagline">DESIGNER / MULTIMEDIA</div>
+      <h1>张设计<span>.</span></h1>
+      <p class="description">专注于品牌视觉设计、UI/UX体验设计与多媒体创意，用极简美学诠释品牌价值</p>
+      <div class="hero-buttons">
+        <a href="graphic.html" class="btn btn-primary">浏览作品</a>
+        <a href="contact.html" class="btn btn-secondary">联系我</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <section class="work-categories">
+    <div class="container">
+      <div class="section-title">
+        <h2>作品分类</h2>
+        <p>探索我的四大作品领域，每一个都是精心雕琢的创意结晶</p>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card" onclick="location.href='graphic.html'">
+          <div class="category-image" style="background-image: url('https://neeko-copilot.bytedance.net/api/text2image?prompt=minimalist%20graphic%20design%20poster%20with%20geometric%20shapes%20abstract%20art%20black%20white%20blue&image_size=landscape_16_9')"></div>
+          <div class="category-info">
+            <h3>平面设计</h3>
+            <p>海报、VI、画册、包装</p>
+          </div>
+        </div>
+        <div class="category-card" onclick="location.href='video.html'">
+          <div class="category-image" style="background-image: url('https://neeko-copilot.bytedance.net/api/text2image?prompt=video%20motion%20graphics%20abstract%20colorful%20animation%20dark%20background%20professional&image_size=landscape_16_9')"></div>
+          <div class="category-info">
+            <h3>视频作品</h3>
+            <p>宣传片、MG动画、短视频</p>
+          </div>
+        </div>
+        <div class="category-card" onclick="location.href='web.html'">
+          <div class="category-image" style="background-image: url('https://neeko-copilot.bytedance.net/api/text2image?prompt=modern%20website%20design%20mockup%20clean%20minimalist%20interface%20professional&image_size=landscape_16_9')"></div>
+          <div class="category-info">
+            <h3>网页设计</h3>
+            <p>官网、活动页、电商页面</p>
+          </div>
+        </div>
+        <div class="category-card" onclick="location.href='ui.html'">
+          <div class="category-image" style="background-image: url('https://neeko-copilot.bytedance.net/api/text2image?prompt=mobile%20app%20ui%20design%20mockup%20smartphone%20screen%20modern%20interface&image_size=landscape_16_9')"></div>
+          <div class="category-info">
+            <h3>UI设计</h3>
+            <p>APP界面、小程序、图标</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-works">
+    <div class="container">
+      <div class="section-title">
+        <h2>精选作品</h2>
+        <p>近期最具代表性的设计作品</p>
+      </div>
+      <div class="works-grid">
+        <div class="work-card" onclick="location.href='detail.html?id=1'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=minimalist%20brand%20poster%20design%20elegant%20typography%20blue%20accent%20clean&image_size=landscape_4_3" alt="品牌海报" class="work-image">
+          <div class="work-info">
+            <h4>品牌视觉海报</h4>
+            <p>为科技品牌设计的系列宣传海报</p>
+            <div class="work-tags">
+              <span class="work-tag">平面</span>
+              <span class="work-tag">品牌</span>
+            </div>
+          </div>
+        </div>
+        <div class="work-card" onclick="location.href='detail.html?id=2'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=mobile%20app%20interface%20design%20modern%20clean%20ui%20dark%20theme&image_size=portrait_4_3" alt="APP界面" class="work-image">
+          <div class="work-info">
+            <h4>健康管理APP</h4>
+            <p>完整的移动端应用界面设计</p>
+            <div class="work-tags">
+              <span class="work-tag">UI</span>
+              <span class="work-tag">APP</span>
+            </div>
+          </div>
+        </div>
+        <div class="work-card" onclick="location.href='detail.html?id=3'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=corporate%20website%20design%20professional%20modern%20clean%20layout&image_size=landscape_4_3" alt="企业官网" class="work-image">
+          <div class="work-info">
+            <h4>企业官网设计</h4>
+            <p>高端制造企业品牌官网</p>
+            <div class="work-tags">
+              <span class="work-tag">网页</span>
+              <span class="work-tag">响应式</span>
+            </div>
+          </div>
+        </div>
+        <div class="work-card" onclick="location.href='detail.html?id=4'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=product%20packaging%20design%20elegant%20minimalist%20premium%20brand&image_size=landscape_4_3" alt="产品包装" class="work-image">
+          <div class="work-info">
+            <h4>护肤品包装设计</h4>
+            <p>高端护肤品牌系列包装</p>
+            <div class="work-tags">
+              <span class="work-tag">平面</span>
+              <span class="work-tag">包装</span>
+            </div>
+          </div>
+        </div>
+        <div class="work-card" onclick="location.href='detail.html?id=5'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=video%20motion%20graphic%20animation%20colorful%20abstract%20visual%20effects&image_size=landscape_4_3" alt="MG动画" class="work-image">
+          <div class="work-info">
+            <h4>品牌MG动画</h4>
+            <p>产品介绍动画短片</p>
+            <div class="work-tags">
+              <span class="work-tag">视频</span>
+              <span class="work-tag">MG动画</span>
+            </div>
+          </div>
+        </div>
+        <div class="work-card" onclick="location.href='detail.html?id=6'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=brand%20identity%20design%20logo%20business%20cards%20stationery%20minimalist&image_size=landscape_4_3" alt="品牌VI" class="work-image">
+          <div class="work-info">
+            <h4>餐饮品牌VI</h4>
+            <p>连锁餐饮品牌视觉识别系统</p>
+            <div class="work-tags">
+              <span class="work-tag">平面</span>
+              <span class="work-tag">VI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-left">
+          <h3>PORTFOLIO<span>.</span></h3>
+          <p>用设计创造价值，用创意连接世界</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">首页</a>
+          <a href="about.html">关于我</a>
+          <a href="graphic.html">作品</a>
+          <a href="contact.html">联系</a>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="站酷"><i class="fab fa-behance"></i></a>
+          <a href="#" aria-label="Behance"><i class="fab fa-dribbble"></i></a>
+          <a href="#" aria-label="Dribbble"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>© 2024 张设计. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const navLinks = document.getElementById('navLinks');
+    const hamburger = document.getElementById('hamburger');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        hamburger.classList.remove('active');
+      });
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.category-card, .work-card').forEach(card => {
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>
